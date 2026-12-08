@@ -880,12 +880,31 @@ b, strong {
 }
 
 .institution-icon {
-  height: 1.15em;
-  width: auto;
-  max-width: 5.5em;
-  vertical-align: -0.2em;
-  margin-right: 0.35rem;
+  display: inline-block;
+  width: 1.25em;
+  height: 1.25em;
+  vertical-align: -0.25em;
+  margin-right: 0.4rem;
   object-fit: contain;
+  box-sizing: border-box;
+}
+
+/* Logos are dark/colored on transparent: give them a light chip in dark mode */
+.dark-mode .institution-icon {
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 2px;
+}
+
+.inline-logo {
+  height: 1.3em;
+  width: auto;
+  vertical-align: middle;
+  margin: 0 2px;
+}
+
+.dark-mode .inline-logo {
+  filter: invert(1);
 }
 
 @media (max-width: 991px) {
