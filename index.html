@@ -127,7 +127,8 @@ https://www.tooplate.com/view/2115-marvel
                 <div class="col-lg-4 col-md-12 col-12 profile-photo-col">
                   <div class="profile-photo-wrap" style="max-width: 280px; margin: auto; text-align: left;">
                     <img src="files/profile_image.jpg" alt="Headshot of Jasmine, a Korean woman wearing a white collared shirt under a light gray sweater vest, smiling softly against a plain light pink background." style="width: 100%; height: auto; border-radius: 24px;">
-                  </div>                  
+                    <button type="button" class="profile-email" data-email="jeongahlee@umass.edu" title="Click to copy">jeongahlee [AT] umass.edu</button>
+                  </div>
                </div>
   
 
@@ -188,10 +189,10 @@ https://www.tooplate.com/view/2115-marvel
                   </a>
                   <div class="pub-abstract">
                     <span class="abstract-excerpt">
-                      Abstract: Many web visualizations are deployed as SVG, preserving their visual appearance but typically discarding the semantic structure—components, roles, and encodings—that machines need. Once rendered and published, information about a visualization's components, roles, and encodings is no longer explicitly available, blocking tasks such as querying, accessibility, explanation, personalization, and transformation. We introduce CSL, an AI-enabled multi-stage pipeline that recovers visualization semantics from deployed SVGs through two mechanisms
+                      Abstract: Many web visualizations are deployed as SVG, preserving their visual appearance but typically discarding the semantic structure—components, roles, and encodings—that machines need. Once rendered and published, information about a visualization's components, roles, and encodings is no longer explicitly available, blocking tasks such as querying, accessibility, explanation, personalization, and transformation. We introduce CSL, an AI-enabled multi-stage pipeline that recovers visualization semantics from deployed SVGs through two mechanisms:
                     </span>
                     <span class="abstract-content">
-                      : (1) cohort-based decomposition, which groups heterogeneous SVG primitives into structurally coherent subsets to reduce the labeling space, and (2) hybrid semantic grounding, which pairs model-based inference with deterministic structural validation and propagation. CSL outputs Semantic SVG (SSVG), where each element is annotated with its graphical mark type, visualization role, and data role. We evaluated CSL end-to-end on 102 SVG visualizations, achieving global macro-averaged accuracy of 0.822 (mark type), 0.853 (visualization role), and 0.860 (data role). An ablation study against a non-cohort whole-chart baseline showed that cohorting significantly improves accuracy (paired t-test t > 20, p < 0.001; Cohen's d > 2.0). Additionally, repeated labeling of one randomly selected SVG over 100 runs yielded mean agreement above 91.9% on all three semantic attributes.
+                      (1) cohort-based decomposition, which groups heterogeneous SVG primitives into structurally coherent subsets to reduce the labeling space, and (2) hybrid semantic grounding, which pairs model-based inference with deterministic structural validation and propagation. CSL outputs Semantic SVG (SSVG), where each element is annotated with its graphical mark type, visualization role, and data role. We evaluated CSL end-to-end on 102 SVG visualizations, achieving global macro-averaged accuracy of 0.822 (mark type), 0.853 (visualization role), and 0.860 (data role). An ablation study against a non-cohort whole-chart baseline showed that cohorting significantly improves accuracy (paired t-test t > 20, p < 0.001; Cohen's d > 2.0). Additionally, repeated labeling of one randomly selected SVG over 100 runs yielded mean agreement above 91.9% on all three semantic attributes.
                     </span>
                     <a href="javascript:void(0)" class="read-more">Read more</a>
                     <br>
@@ -215,7 +216,7 @@ https://www.tooplate.com/view/2115-marvel
                       Abstract: Language models are increasingly being deployed for conversational support in informal caregiving contexts, where interactions often extend beyond information-seeking: caregivers seek emotional reassurance, guidance, and help, while navigating uncertain, relationally complex care decisions. Yet most safety evaluations assess model behavior under generic prompts, leaving a critical question unexamined: does a model's safety profile change with its support role?
                     </span>
                     <span class="abstract-content">
-                      We study this by operationalizing four expert-reviewed support roles grounded in social support theory: Inform, Coach, Relate, and Listen, and comparing them against two baseline controls: a basic prompting condition and a retrieval-augmented generation (RAG) condition. We evaluate across three language models (GPT-4o-mini, Llama-3.1-8B-Instruct, and MedGemma-1.5-4b-it) on 5,000 real-world queries from online Alzheimer's Disease and Related Dementias (ADRD) communities. We find that the LLM's support role systematically shapes both the prevalence and composition of interactional risks. Furthermore, a human evaluation study reveals a perceived quality--safety tension: more directive, information-oriented roles are rated as more helpful and trustworthy despite exhibiting elevated interactional risk profiles. We release ~90,000 support role-conditioned model responses with risk annotations as an ecologically grounded resource for research on safer LLM-mediated conversational support.
+                      We study this by operationalizing four expert-reviewed support roles grounded in social support theory: Inform, Coach, Relate, and Listen, and comparing them against two baseline controls: a basic prompting condition and a retrieval-augmented generation (RAG) condition. We evaluate across three language models (GPT-4o-mini, Llama-3.1-8B-Instruct, and MedGemma-1.5-4b-it) on 5,000 real-world queries from online Alzheimer's Disease and Related Dementias (ADRD) communities. We find that the LLM's support role systematically shapes both the prevalence and composition of interactional risks. Furthermore, a human evaluation study reveals a perceived quality–safety tension: more directive, information-oriented roles are rated as more helpful and trustworthy despite exhibiting elevated interactional risk profiles. We release ~90,000 support role-conditioned model responses with risk annotations as an ecologically grounded resource for research on safer LLM-mediated conversational support.
                     </span>
                     <a href="javascript:void(0)" class="read-more">Read more</a>
                     <br>
@@ -236,11 +237,11 @@ https://www.tooplate.com/view/2115-marvel
                   </a>
                   <div class="pub-abstract">
                     <span class="abstract-excerpt">
-                      Abstract: Caregivers seeking AI-mediated support express complex needs - information-seeking, emotional validation, and distress cues - that warrant careful evaluation of response safety and appropriateness. Existing AI evaluation frameworks, primarily focused on general risks (toxicity, hallucinations, policy violations, etc) may not adequately capture the nuanced risks of LLM-responses in caregiving-contexts. 
-                      We introduce RUBRIX (Rubric-based Risk Index), a theory-driven, clinician-validated framework for evaluating risks in LLM caregiving responses. 
+                      Abstract: Caregivers seeking AI-mediated support express complex needs—information-seeking, emotional validation, and distress cues—that warrant careful evaluation of response safety and appropriateness. Existing AI evaluation frameworks, primarily focused on general risks (toxicity, hallucinations, policy violations, etc.), may not adequately capture the nuanced risks of LLM responses in caregiving contexts.
+                      We introduce RubRIX (Rubric-based Risk Index), a theory-driven, clinician-validated framework for evaluating risks in LLM caregiving responses. 
                        </span>
                     <span class="abstract-content">
-                      Grounded in the Elements of an Ethic of Care, RubRIX operationalizes five empirically-derived risk dimensions: Inattention, Bias & Stigma, Information Inaccuracy, Uncritical Affirmation, and Epistemic Arrogance. We evaluate six state-of-the-art LLMs on over 20,000 caregiver queries from Reddit and ALZConnected. Rubric-guided refinement consistently reduced risk-components by 45- 98% after one iteration across models. This work contributes a methodological approach for developing domain-sensitive, user-centered evaluation frameworks for high-burden con- texts. Our findings highlight the importance of domain-sensitive, interactional risk evalua- tion for the responsible deployment of LLMs in caregiving support contexts. We release bench- mark datasets to enable future research on con- textual risk evaluation in AI-mediated support.  
+                      Grounded in the Elements of an Ethic of Care, RubRIX operationalizes five empirically-derived risk dimensions: Inattention, Bias & Stigma, Information Inaccuracy, Uncritical Affirmation, and Epistemic Arrogance. We evaluate six state-of-the-art LLMs on over 20,000 caregiver queries from Reddit and ALZConnected. Rubric-guided refinement consistently reduced risk components by 45–98% after one iteration across models. This work contributes a methodological approach for developing domain-sensitive, user-centered evaluation frameworks for high-burden contexts. Our findings highlight the importance of domain-sensitive, interactional risk evaluation for the responsible deployment of LLMs in caregiving support contexts. We release benchmark datasets to enable future research on contextual risk evaluation in AI-mediated support.  
                     </span>
                     <a href="javascript:void(0)" class="read-more">Read more</a>
                     <br>
@@ -274,7 +275,7 @@ https://www.tooplate.com/view/2115-marvel
               </div>
 
               <div class="publication">
-                <h5>6. IoT Idge-Cloud: An Internet-of-Things Edge-Empowered Cloud System for Device management in Smart Spaces</h5>
+                <h5>6. IoT Edge-Cloud: An Internet-of-Things Edge-Empowered Cloud System for Device Management in Smart Spaces</h5>
                 <p>
                   <em>IEEE Network Magazine (IEEE Network 2023)</em><br>
                     Yoseop Joseph Ahn, Minje Kim, <span style="color: #4285F4;">Jeongah Lee</span>, <a href="https://chrisshen.github.io/" target="_blank" class="author-link">Yiwen Shen</a>, <a href="https://iotlab.skku.edu/people-jaehoon-jeong.php" target="_blank" class="author-link">Jaehoon Paul Jeong</a>
@@ -436,7 +437,7 @@ https://www.tooplate.com/view/2115-marvel
                                 </h5>
                                 <p>
                                   • As a member of the Digital Health Care Research Team, I developed a model that predicts lung cancer TNM stage using an Electronic Health Record (EHR) dataset
-                                  <br>• Finetuned Large Language Models (LLMs) in resource-restricted settings, optimizing performance while employing prompt engineering techniques
+                                  <br>• Fine-tuned Large Language Models (LLMs) in resource-restricted settings, optimizing performance while employing prompt engineering techniques
                                 </p>
                             </div>
                         </div>
@@ -451,7 +452,7 @@ https://www.tooplate.com/view/2115-marvel
                                   <span class="institution"><a href="https://www.cipherome.com/" target="_blank" class="institution-link"><img src="files/logos/cipherome.png" alt="" class="institution-icon">Cipherome, Inc</a></span>
                                 </h5>
                                 <p>
-                                  • As a member of the Advanced Research Team, I developed the pipeline for machine learning module within a clinician-focused medical data analysis platform
+                                  • As a member of the Advanced Research Team, I developed the pipeline for the machine learning module within a clinician-focused medical data analysis platform
                                   <br>• Conducted research on patient clustering, leveraging Common Data Model (CDM) data
                                   <br>• Crafted wireframes that embody comprehensive UI/UX enhancements to elevate the overall user experience
                                 </p>  
@@ -468,9 +469,9 @@ https://www.tooplate.com/view/2115-marvel
                                   <span class="institution"><a href="https://cse.skku.edu/eng_cse/index.do" target="_blank" class="institution-link"><img src="files/logos/skku.png" alt="" class="institution-icon">SKKU</a></span>
                                 </h5>
                                 <p>
-                                  • Supervised by Prof. Jaehool Paul Jeong (<a href="http://iotlab.skku.edu/" target="_blank" id="link">Internet-of-Things(IoT) Lab</a>)
-                                  <br>• Developed the application that manages smart devices through visualization                 
-                                  <br>• Improved location tracking accuracy by 32%~39% by combining Smart Pedestrian Dead-Reckoning(SmartPDR) and Particle Filter-Indoor Positioning System(PF-IPS)
+                                  • Supervised by Prof. Jaehoon Paul Jeong (<a href="http://iotlab.skku.edu/" target="_blank" id="link">Internet-of-Things (IoT) Lab</a>)
+                                  <br>• Developed an application that manages smart devices through visualization
+                                  <br>• Improved location tracking accuracy by 32–39% by combining Smart Pedestrian Dead-Reckoning (SmartPDR) and Particle Filter-Indoor Positioning System (PF-IPS)
                                 </p>
                             </div>
                         </div>
@@ -483,7 +484,7 @@ https://www.tooplate.com/view/2115-marvel
 
             <h4>Awards and Honors</h4>
             <p>
-              • 3rd Place (Grand Prize), Chung-ang University AI and Humanities Academic Paper contest | Jan 2023 <br>
+              • 3rd Place (Grand Prize), Chung-Ang University AI and Humanities Academic Paper contest | Jan 2023 <br>
               • 1st Place (Grand Prize), Kookmin University self-driving contest | Nov 2021 <br>
               • 3rd Place (Grand Prize), Sungkyunkwan University AI x Bookathon contest | Jan 2021<br>
               • Volunteering Excellence Prize, NIA (National Information Society Agency) | Dec 2020<br>
@@ -656,8 +657,7 @@ https://www.tooplate.com/view/2115-marvel
                <div class="row">
 
                     <div class="col-lg-12 col-12">                                
-                        <p class="copyright-text text-center">Copyright &copy; 2024 - 2026 Jeongah Jasmine Lee . All rights reserved</p>
-                        <p class="copyright-text text-center">Designed by <a rel="nofollow" href="https://www.facebook.com/tooplate">Tooplate</a></p>
+                        <p class="copyright-text text-center">Copyright &copy; 2024 - 2026 Jeongah Jasmine Lee. All rights reserved.</p>
                     </div>
                     
                </div>

@@ -368,7 +368,7 @@ b, strong {
 
 .timeline-wrapper {
   position: relative;
-  padding: 22px 0;
+  padding: 8px 0;
   margin-left: 1.0em; 
 }
 .timeline-wrapper:last-child:before {
@@ -394,7 +394,7 @@ b, strong {
   padding: 0 10px;
   line-height: 31px;
   text-align: center;
-  top: 22px;
+  top: 8px;
   box-sizing: border-box;
 }
 .timeline-yr span {
@@ -603,7 +603,7 @@ b, strong {
   }
 
   .timeline-wrapper {
-    padding: 14px 0;
+    padding: 6px 0;
   }
 
   .timeline-info {
@@ -777,11 +777,18 @@ b, strong {
 .pub-abstract {
   flex: 1;
   min-width: 0;
+  font-size: 15px;
+  line-height: 1.5;
 }
 
 @media (max-width: 767px) {
   .pub-body {
     flex-direction: column;
+  }
+
+  .pub-abstract {
+    font-size: 13px;
+    line-height: 1.4;
   }
 
   .pub-fig {
@@ -907,6 +914,43 @@ b, strong {
   filter: invert(1);
 }
 
+.profile-email {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 4px 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: #222222;
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.profile-email:hover {
+  color: #222222;
+  background: #e8e8e8;
+  text-decoration: none;
+}
+
+.profile-email:focus {
+  outline: none;
+}
+
+.dark-mode .profile-email {
+  color: #e8e8e8;
+  background: #2a2a2a;
+  border-color: #444;
+}
+
+.dark-mode .profile-email:hover {
+  color: #ffffff;
+  background: #333333;
+}
+
 @media (max-width: 991px) {
   .about .row {
     display: flex;
@@ -921,6 +965,12 @@ b, strong {
   .profile-photo-wrap {
     max-width: 180px !important;
     margin: 0 auto !important;
+    text-align: center !important;
+  }
+
+  .profile-email {
+    font-size: 0.72rem;
+    padding: 3px 8px;
   }
 }
 

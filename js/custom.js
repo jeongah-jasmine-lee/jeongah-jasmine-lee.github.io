@@ -105,3 +105,45 @@ document.querySelectorAll('.read-more').forEach(function(link) {
     }
   });
 })();
+
+// Copy profile email on click
+(function() {
+  var emailBtn = document.querySelector('.profile-email');
+  if (!emailBtn) return;
+
+  var originalText = emailBtn.textContent;
+
+  emailBtn.addEventListener('click', function() {
+    var email = emailBtn.getAttribute('data-email') || 'jeongahlee@umass.edu';
+
+    function showCopied() {
+      emailBtn.textContent = 'Copied!';
+      setTimeout(function() {
+        emailBtn.textContent = originalText;
+      }, 1200);
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(showCopied).catch(function() {
+        fallbackCopy(email, showCopied);
+      });
+    } else {
+      fallbackCopy(email, showCopied);
+    }
+  });
+
+  function fallbackCopy(text, onSuccess) {
+    var input = document.createElement('textarea');
+    input.value = text;
+    input.setAttribute('readonly', '');
+    input.style.position = 'absolute';
+    input.style.left = '-9999px';
+    document.body.appendChild(input);
+    input.select();
+    try {
+      document.execCommand('copy');
+      onSuccess();
+    } catch (err) {}
+    document.body.removeChild(input);
+  }
+})();
